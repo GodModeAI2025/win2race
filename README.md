@@ -101,3 +101,7 @@ swift build
 swift test
 ./script/build_and_run.sh --verify
 ```
+
+## License
+
+Private research and training project. Original contributions are available under the [MIT License](LICENSE).
